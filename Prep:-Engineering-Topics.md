@@ -16,3 +16,7 @@
 
 ###  How to think like a programmer — lessons in problem solving: 
 3. "Pay attention. This is the most important step of all. Do not try to solve one big problem. You will cry. Instead, break it into sub-problems. These sub-problems are much easier to solve. Then, solve each sub-problem one by one. Begin with the simplest. Simplest means you know the answer (or are closer to that answer).After that, simplest means this sub-problem being solved doesn’t depend on others being solved. Once you solved every sub-problem, connect the dots."
+
+### The 5 Whys and Hows:
+4. The five whys are used for drilling down into a problem and the five hows are used to develop the details of a solution to a problem. Both are designed to bring clarity and refinement to a problem statement or a potential solution and get to the root cause or root solution.
+> http://asq.org/healthcare-use/why-quality/five-whys.html
