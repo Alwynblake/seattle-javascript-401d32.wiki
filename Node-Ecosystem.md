@@ -2,7 +2,7 @@
 
 
 ## Node Module Wrapper:
-A. Before a module's code is executed, Node.js will wrap it with a function wrapper that looks like the following:
+**A.** Before a module's code is executed, Node.js will wrap it with a function wrapper that looks like the following:
 
 * (function(exports, require, module, __filename, __dirname) {
 * // Module code actually lives in here
@@ -15,15 +15,19 @@ A. Before a module's code is executed, Node.js will wrap it with a function wrap
 
 
 ##  A gentle intro to tdd in js:
-B. TDD is an approach to writing software where you write tests before you write application code. The basic steps are:
+**B.** TDD is an approach to writing software where you write tests before you write application code. The basic steps are:
 * Red: Write a test and make sure it fails.
 * Green: Write the simplest, easiest possible code to make the test pass.
 * Refactor: Optimise and/or simplify the application code, making sure that all the tests still pass.
 * (These three steps form the TDD mantra: ‘red, green, refactor’).
 
-###TDD strongly encourages one to:
+### TDD strongly encourages one to:
 1. Write tests; and
 2. Write smaller, easier-to-understand units of code.
 
+> https://jrsinclair.com/articles/2016/gentle-introduction-to-javascript-tdd-intro/
 
-> http://asq.org/healthcare-use/why-quality/five-whys.html
+## Getting started with nodeJS on travisCI:
+**c.**  The easiest way to specify Node.js versions is to use one or more of the latest releases in your .travis.yml
+
+> https://docs.travis-ci.com/user/languages/javascript-with-nodejs
