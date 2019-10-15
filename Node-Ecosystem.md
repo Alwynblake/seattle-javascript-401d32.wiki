@@ -14,9 +14,16 @@ A. Before a module's code is executed, Node.js will wrap it with a function wrap
 2. The convenience variables __filename and __dirname, containing the module's absolute filename and directory path.
 
 
-##  A gentle intro to tdd in js
-B. "Pay attention. This is the most important step of all. Do not try to solve one big problem. You will cry. Instead, break it into sub-problems. These sub-problems are much easier to solve. Then, solve each sub-problem one by one. Begin with the simplest. Simplest means you know the answer (or are closer to that answer).After that, simplest means this sub-problem being solved doesn’t depend on others being solved. Once you solved every sub-problem, connect the dots."
+##  A gentle intro to tdd in js:
+B. TDD is an approach to writing software where you write tests before you write application code. The basic steps are:
+* Red: Write a test and make sure it fails.
+* Green: Write the simplest, easiest possible code to make the test pass.
+* Refactor: Optimise and/or simplify the application code, making sure that all the tests still pass.
+* (These three steps form the TDD mantra: ‘red, green, refactor’).
 
-### The 5 Whys and Hows:
-4. The five whys are used for drilling down into a problem and the five hows are used to develop the details of a solution to a problem. Both are designed to bring clarity and refinement to a problem statement or a potential solution and get to the root cause or root solution.
+###TDD strongly encourages one to:
+1. Write tests; and
+2. Write smaller, easier-to-understand units of code.
+
+
 > http://asq.org/healthcare-use/why-quality/five-whys.html
