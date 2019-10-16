@@ -31,3 +31,7 @@ e.g.-
 3. Functional Inheritance -- The primary advantage of using functions for extension is that it allows you to use the function closure to encapsulate private data. In other words, you can enforce private state.
 > https://medium.com/javascript-scene/3-different-kinds-of-prototypal-inheritance-es6-edition-32d777fa16c9
 
+## Functional Programming
+* Functional Programming avoids changing-state and mutable data.
+https://eloquentjavascript.net/1st_edition/chapter6.html
+
