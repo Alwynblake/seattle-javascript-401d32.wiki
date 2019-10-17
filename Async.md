@@ -1,4 +1,4 @@
-### Fs module docks
+## Fs module docks
 < https://nodejs.org/dist/latest-v6.x/docs/api/fs.html#fs_file_system
 
 * The asynchronous form always takes a completion callback as its last argument. The arguments passed to the completion callback depend on the method, but the first argument is always reserved for an exception. If the operation was completed successfully, then the first argument will be null or undefined.
@@ -17,7 +17,7 @@ When using the synchronous form any exceptions are immediately thrown. You can u
  readFile() propagates it back for you to handle.
 
 
-### Eloquent Javascript – chapter 11
+## Eloquent Javascript – chapter 11
 https://eloquentjavascript.net/Eloquent_JavaScript.pdf  
 
 1. Asynchronicity - In a synchronous programming model, things happen one at a time. When you call a function that performs a long-running action, it returns only when the action has finished and it can return the result. This stops your program for the time the action takes. An asynchronous model allows multiple things to happen at the same time. When you start an action, your program continues to run. When the action finishes, the program is informed and gets access to the result (for example, the data read from disk). 
