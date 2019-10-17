@@ -18,7 +18,7 @@ When using the synchronous form any exceptions are immediately thrown. You can u
 
 
 ## Eloquent Javascript – chapter 11
-https://eloquentjavascript.net/Eloquent_JavaScript.pdf  
+< https://eloquentjavascript.net/Eloquent_JavaScript.pdf  
 
 1. Asynchronicity - In a synchronous programming model, things happen one at a time. When you call a function that performs a long-running action, it returns only when the action has finished and it can return the result. This stops your program for the time the action takes. An asynchronous model allows multiple things to happen at the same time. When you start an action, your program continues to run. When the action finishes, the program is informed and gets access to the result (for example, the data read from disk). 
 
@@ -31,10 +31,18 @@ The easiest way to create a promise is by calling Promise.resolve. This function
 
 4. Failure - promises have a catch method that registers a handler to be called when the promise is rejected, similar to how then handlers handle normal resolution. It’s also very much like then in that it returns a new promise, which resolves to the original promise’s value if it resolves normally and to the result of the catch handler otherwise. If a catch handler throws an error, the new promise is also rejected.
 
+## Async/Await
+< https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function
 
+1. The async function declaration defines an asynchronous function, which returns an AsyncFunction object. An asynchronous function is a function which operates asynchronously via the event loop, using an implicit Promise to return its result.
 
+## Understanding Jest Mocks
+< https://medium.com/@rickhanlonii/understanding-jest-mocks-f0046c68e53c
 
-
+1. Mocking is a technique to isolate test subjects by replacing dependencies with objects that you can control and inspect. A dependency can be anything your subject depends on, but it is typically a module that the subject imports.
+* For JavaScript mocking libraries: 
+__ < https://github.com/testdouble/testdouble.js
+__ < https://sinonjs.org/
 
 
 
