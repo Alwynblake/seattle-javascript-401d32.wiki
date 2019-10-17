@@ -44,5 +44,10 @@ The easiest way to create a promise is by calling Promise.resolve. This function
 __ < https://github.com/testdouble/testdouble.js
 __ < https://sinonjs.org/
 
+* The goal for mocking is to replace something we don’t control with something we do.
 
+2. There are three main types of module and function mocking in Jest:
+* jest.fn: Mock a function
+* jest.mock: Mock a module
+* jest.spyOn: Spy or mock a function
 
