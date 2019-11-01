@@ -20,14 +20,24 @@ The parameters of the callback function are:
 Types of Middleware
 Mongoose has 4 types of middleware: document middleware, model middleware, aggregate middleware, and query middleware. Document middleware is supported for the following document functions. In document middleware functions, this refers to the document.
 •	validate
+
 •	save
+
 •	remove
+
 •	updateOne
+
 •	deleteOne
+
 •	init (note: init hooks are synchronous)
+
 Use Cases
 Middleware are useful for atomizing model logic. Here are some other ideas:
+
 •	complex validation
+
 •	removing dependent documents (removing a user removes all his blogposts)
+
 •	asynchronous defaults
+
 •	asynchronous tasks that a certain action triggers
