@@ -31,7 +31,7 @@ nsp.on('connection', function(socket){
 nsp.emit('hi', 'everyone!');
 ```
 
-*On the client side, you tell Socket.IO client to connect to that namespace.The namespace is an implementation detail of the Socket.IO protocol, and is not related to the actual URL of the underlying transport, which defaults to` /socket.io/…` :
+* On the client side, you tell Socket.IO client to connect to that namespace.The namespace is an implementation detail of the Socket.IO protocol, and is not related to the actual URL of the underlying transport, which defaults to` /socket.io/…` :
 
 ```js
 const socket = io('/my-namespace');
@@ -72,8 +72,8 @@ io.on('connection', function(socket){
 ### Remote Connections
 >https://socket.io/docs/rooms-and-namespaces/#Sending-messages-from-the-outside-world
 
-*In some cases, you might want to emit events to sockets in Socket.IO namespaces / rooms from outside the context of your Socket.IO processes.
-*There’s several ways to tackle this problem, like implementing your own channel to send messages into the process.
+* In some cases, you might want to emit events to sockets in Socket.IO namespaces / rooms from outside the context of your Socket.IO processes.
+* There’s several ways to tackle this problem, like implementing your own channel to send messages into the process.
 To facilitate this use case, we created two modules:
 •	socket.io-redis
 •	socket.io-emitter
