@@ -75,8 +75,8 @@ io.on('connection', function(socket){
 * In some cases, you might want to emit events to sockets in Socket.IO namespaces / rooms from outside the context of your Socket.IO processes.
 * There’s several ways to tackle this problem, like implementing your own channel to send messages into the process.
 To facilitate this use case, we created two modules:
-•	socket.io-redis
-•	socket.io-emitter
+* socket.io-redis
+* socket.io-emitter
 
 
 
