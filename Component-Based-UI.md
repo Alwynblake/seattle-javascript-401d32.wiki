@@ -4,14 +4,13 @@
 React hello world
 > https://reactjs.org/docs/hello-world.html
 
-JSX is a syntax extension to JavaScript. It’s recommend using it with React to describe what the UI should look like. 
+* JSX is a syntax extension to JavaScript. It’s recommend using it with React to describe what the UI should look like. 
 
-When React sees an element representing a user-defined component, it passes JSX attributes to this component as a single object. We call this object “props”.
+* When React sees an element representing a user-defined component, it passes JSX attributes to this component as a single object. We call this object “props”.
 
-For example, this code renders “Hello, Sara” on the page:
+* For example, this code renders “Hello, Sara” on the page:
 
-Js```
-function Welcome(props) {
+Js``` function Welcome(props) {
   return <h1>Hello, {props.name}</h1>;
 }
 
@@ -19,10 +18,10 @@ const element = <Welcome name="Sara" />;
 ReactDOM.render(
   element,
   document.getElementById('root')
-);
-```
+);```
 
 * A recap of what happened in the example above:
+
 1.	We call ReactDOM.render() with the <Welcome name="Sara" /> element.
 2.	React calls the Welcome component with {name: 'Sara'} as the props.
 3.	Our Welcome component returns a <h1>Hello, Sara</h1> element as the result.
