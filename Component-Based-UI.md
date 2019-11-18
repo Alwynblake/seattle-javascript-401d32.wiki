@@ -36,7 +36,7 @@ ReactDOM.render(
 •	For example, consider this Comment component: 
 
 
-Js```
+```
 function Comment(props) {
   return (
     <div className="Comment">
@@ -59,11 +59,12 @@ function Comment(props) {
   );
 }
 ```
+
 •	It accepts author (an object), text (a string), and date (a date) as props, and describes a comment on a social media website.
 •	This component can be tricky to change because of all the nesting, and it is also hard to reuse individual parts of it. Let’s extract a few components from it.
 •	First, extract Avatar:
 
-Js```
+```
 function Avatar(props) {
   return (
     <img className="Avatar"
@@ -78,7 +79,8 @@ function Avatar(props) {
 •	We recommend naming props from the component’s own point of view rather than the context in which it is being used.
 •	We can now simplify Comment a tiny bit: 
 
-Js```
+
+```
 function Comment(props) {
   return (
     <div className="Comment">
@@ -101,7 +103,7 @@ function Comment(props) {
 
 •	Next, we extract a UserInfo component that renders an Avatar next to the user’s name:
 
-Js```
+```
 function UserInfo(props) {
   return (
     <div className="UserInfo">
@@ -116,7 +118,7 @@ function UserInfo(props) {
 
 •	This lets us simplify Comment even further:
 
-Js```
+```
 function Comment(props) {
   return (
     <div className="Comment">
