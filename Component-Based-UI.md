@@ -134,3 +134,5 @@ function Comment(props) {
 }
 ```
 
+### Handling events
+https://reactjs.org/docs/handling-events.html
