@@ -10,7 +10,7 @@ React hello world
 
 * For example, this code renders “Hello, Sara” on the page:
 
-js``` 
+``` 
 function Welcome(props) {
   return <h1>Hello, {props.name}</h1>;
 }
