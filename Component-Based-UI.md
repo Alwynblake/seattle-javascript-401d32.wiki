@@ -20,9 +20,9 @@ ReactDOM.render(
   element,
   document.getElementById('root')
 );
-
 ```
-A recap of what happened in the example above:
+
+* A recap of what happened in the example above:
 1.	We call ReactDOM.render() with the <Welcome name="Sara" /> element.
 2.	React calls the Welcome component with {name: 'Sara'} as the props.
 3.	Our Welcome component returns a <h1>Hello, Sara</h1> element as the result.
@@ -30,6 +30,7 @@ A recap of what happened in the example above:
 
 
 ## Extracting Components
+
 •	Don’t be afraid to split components into smaller components.
 •	For example, consider this Comment component: 
 
