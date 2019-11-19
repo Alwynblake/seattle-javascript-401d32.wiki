@@ -67,3 +67,7 @@ it('renders correctly', () => {
   expect(tree).toMatchSnapshot();
 });
 ```
+
+## Deploying React Apps to AWS Cloudfront
+
+> https://medium.com/@jeffreyrussom/react-continuous-deployments-with-aws-codepipeline-f5034129ff0e
