@@ -29,7 +29,7 @@ If not, React re-renders and `getSnapshotBeforeUpdate` runs afterwards. This met
 
 ## React State and setState()
 
-*The only way you should change state is via the `setState` method. This method takes an object and merges it into the current state. On top of this, there are a few things you should also know about it.
+* The only way you should change state is via the `setState` method. This method takes an object and merges it into the current state. On top of this, there are a few things you should also know about it.
 First, `setState` is asynchronous. This means state won’t update exactly after you call `setState` and this can lead to some aggravating behavior which we will hopefully now be able to avoid!
 
 ## Props.children
