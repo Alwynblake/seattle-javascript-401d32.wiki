@@ -19,3 +19,20 @@ Since we are able to `hash` our key and determine the exact location where our v
 * If two keys ever ultimately resolved to the same index, then two calls to .Add(key, val) with different keys would overwrite each other.
 
 * Collisions are solved by changing the initial state of the buckets. Instead of starting them all as null we can initialize a LinkedList in each one! Now if two keys resolve to the same index in the array then their key/value pairs can be stored as a node in a linked list. Each index in the array is called a “bucket” because it can store multiple key/value pairs.
+
+## Internal Methods
+*** Add()
+When adding a new key/value pair to a hashtable:
+
+send the key to the GetHash method.
+Once you determine the index of where it should be placed, go to that index
+Check if something exists at that index already, if it doesn’t, add it with the key/value pair.
+If something does exist, add the new key/value pair to the data structure within that bucket.
+Find()
+The Find takes in a key, gets the Hash, and goes to the index location specified. Once at the index location is found in the array, it is then the responsibility of the algorithm the iterate through the bucket and see if the key exists and return the value.
+
+*** Contains()
+The Contains method will accept a key, and return a bool on if that key exists inside the hashtable. The best way to do this is to have the contains call the GetHash and check the hashtable if the key exists in the table given the index returned.
+
+*** GetHash()
+The GetHash will accept a key as a string, conduct the hash, and then return the index of the array where the key/value should be placed.
