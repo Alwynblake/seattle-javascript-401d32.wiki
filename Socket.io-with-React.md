@@ -1,7 +1,7 @@
 ## Socket.io with React
 >https://medium.com/dailyjs/combining-react-with-socket-io-for-real-time-goodness-d26168429a34
 
-•	
+
 * Firstly, install create-react-app to get started. This is easily done by running the following command to install it globally: 
 `npm --global i create-react-app`
 
