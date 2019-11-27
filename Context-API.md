@@ -1,4 +1,5 @@
 ### Context API
+>https://reactjs.org/docs/context.html#when-to-use-context
 
 *  A typical React application passes top-down (parent to child) via props, but this can be cumbersome for certain types of props (e.g. locale preference, UI theme) that are required by many components within an application. Context provides a way to share values like these between components without having to explicitly pass a prop through every level of the tree.
 
