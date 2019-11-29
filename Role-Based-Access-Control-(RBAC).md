@@ -17,3 +17,6 @@
 * Billing – access for one end-user to the billing account.
 * Technical – assigned to users that perform technical tasks.
 * Administrative – access for users that perform administrative tasks.
+
+
+bookmark: >https://www.npmjs.com/package/react-cookies
