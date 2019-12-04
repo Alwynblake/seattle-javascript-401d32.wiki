@@ -54,6 +54,7 @@ ReactDOM.render(
 
 ## Suspense(alpha/beta)
 > https://blog.logrocket.com/async-rendering-in-react-with-suspense-5d0eaac886c8/
+> https://www.youtube.com/watch?v=6g3g0Q_XVb4
 
 * Suspense is a new React feature that was announced recently at the JSConf Conference in Iceland. It aims to help with handling async operations respectively in regard to CPU power and data fetching.
 * Suspense allows you to defer rendering part of your application tree until some condition is met (for example, data from an endpoint or a resource is loaded).
